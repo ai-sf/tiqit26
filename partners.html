@@ -12,7 +12,7 @@ title: Partners
             <div class="partner-label">{{ partner.label }}</div>
           {% endif %}
           <a href="{{ partner.site }}" target="_blank" rel="noopener">
-            <img src="{{ site.url }}/{{ partner.img }}"
+            <img src="{{ partner.img | relative_url }}"
                 alt="{{ partner.title }}"
                 class="responsive-img partner-logo">
           </a>
@@ -35,7 +35,7 @@ title: Partners
             <div class="partner-label">{{ partner2.label }}</div>
           {% endif %}
           <a href="{{ partner2.site }}" target="_blank" rel="noopener">
-            <img src="{{ site.url }}/{{ partner2.img }}"
+            <img src="{{ partner2.img | relative_url }}"
                 alt="{{ partner2.title }}"
                 class="responsive-img partner-logo">
           </a>
